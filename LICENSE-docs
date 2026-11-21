@@ -1,0 +1,28 @@
+Documentation license
+
+Copyright (c) 2026 Rowow LLC
+
+The documentation in this repository is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+To view a copy of this license, visit
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The license text is at https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Files covered by this license:
+
+- README.md
+- BUILDS.md
+- CONTRIBUTING.md
+- the docs/ folder
+- data/README.md
+
+Everything else in this repository, including the membrane diagram, the
+manufacturing process flowchart and the other hardware and design files, is
+licensed under the CERN Open Hardware Licence Version 2, Strongly Reciprocal
+(CERN-OHL-S v2), in the LICENSE file.
+
+Attribution: credit "Rowow LLC", link to
+https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane
+and to the license, and say whether you changed the material.

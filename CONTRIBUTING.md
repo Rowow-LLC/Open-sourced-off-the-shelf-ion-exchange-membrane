@@ -36,4 +36,8 @@ This project involves solvents (THF, MEK, cyclohexanone), fine resin dust, and e
 
 ## Licensing
 
-CERN-OHL-S v2, the CERN Open Hardware Licence (Strongly Reciprocal). You can use, make, sell, and improve the work, including commercially, as long as you pass on your complete design source under the same license. Contributions are accepted under the same license.
+Hardware and design files: CERN-OHL-S v2, the CERN Open Hardware Licence (Strongly Reciprocal). You can use, make, sell, and improve the work, including commercially, as long as you pass on your complete design source under the same license.
+
+Documentation (README.md, BUILDS.md, this file, the docs/ folder and data/README.md): CC BY-SA 4.0, the Creative Commons Attribution-ShareAlike 4.0 International License (https://creativecommons.org/licenses/by-sa/4.0/; notice in LICENSE-docs).
+
+Contributions are accepted under the license that covers the file they change.

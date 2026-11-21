@@ -3,6 +3,7 @@
 > **Low-Cost Heterogeneous Ion Exchange Membrane Formed from Off-the-Shelf Precursors and Manufacturing Process Thereof** (title of the pending US patent application)
 
 [![License: CERN-OHL-S-2.0](https://img.shields.io/badge/License-CERN--OHL--S--2.0-blue.svg)](https://ohwr.org/cern_ohl_s_v2.txt)
+[![Docs License: CC BY-SA 4.0](https://img.shields.io/badge/Docs%20License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![Stars](https://img.shields.io/github/stars/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane?style=social)](https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane/stargazers)
 [![Forks](https://img.shields.io/github/forks/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane?style=social)](https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane/network/members)
 
@@ -71,6 +72,7 @@ None of these builds published ion exchange capacity, area resistance, or permse
 | `BUILDS.md` | Public log of documented community replications (at least 4) |
 | `CONTRIBUTING.md` | How to contribute builds, data, and improvements |
 | `LICENSE` | CERN-OHL-S v2, the CERN Open Hardware Licence (Strongly Reciprocal), open source with share-alike |
+| `LICENSE-docs` | CC BY-SA 4.0 notice for the documentation files (this README, `BUILDS.md`, `CONTRIBUTING.md`, `docs/` and `data/README.md`) |
 
 ---
 
@@ -127,7 +129,9 @@ We welcome contributions from the community! See [CONTRIBUTING.md](CONTRIBUTING.
 
 ## License
 
-This work is released under the [CERN-OHL-S v2](LICENSE) license, the CERN Open Hardware Licence (Strongly Reciprocal). You are free to use, make, sell, and improve it, including for commercial purposes, as long as you pass on the full design source of anything you build under the same license.
+The hardware and design files are released under the [CERN-OHL-S v2](LICENSE) license, the CERN Open Hardware Licence (Strongly Reciprocal). This covers everything in the repository except the documentation listed below, including the membrane diagram and the manufacturing process flowchart. You are free to use, make, sell, and improve them, including for commercial purposes, as long as you pass on the full design source of anything you build under the same license.
+
+The documentation is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the Creative Commons Attribution-ShareAlike 4.0 International License (notice in [LICENSE-docs](LICENSE-docs)). It covers this README, `BUILDS.md`, `CONTRIBUTING.md`, the `docs/` folder and `data/README.md`. You may share and adapt the documentation, including commercially, as long as you credit Rowow LLC, link to the license, say what you changed, and release your adaptations under the same license.
 
 The membrane is also the subject of a pending United States patent application. Rowow LLC has proposed releasing it under a draft Open Technology Charter and a draft Patent Non-Assertion Pledge. Both are pending; neither has been adopted, and neither is in force yet.
 
