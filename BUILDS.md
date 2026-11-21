@@ -2,9 +2,9 @@
 
 Independent replications of the open-source ion exchange membrane. Every entry links to public evidence published by the builder, not by Rowow LLC. The same records are kept in machine-readable form in [`data/replications.csv`](data/replications.csv).
 
-**Documented independent replications with public evidence: 3** (as of 2026-11-03). This is not the total; many more builders have reported builds on the Rowow Discord and in YouTube comments.
+**Documented replications by builders outside Rowow LLC, with public evidence: at least 4** (as of 2026-11-21). This is a minimum, not the total; many more builders have reported builds on the Rowow Discord and in YouTube comments. Build 4 was made from materials supplied by Rowow LLC.
 
-Three builders outside Rowow LLC fabricated the membrane from the published recipe on camera and then ran it in an electrolysis cell. In each case the cell behaved as a cation exchange membrane should: acid formed at the anode side and base at the cathode side of a salt solution.
+Four builders outside Rowow LLC fabricated the membrane from the published recipe on camera and then ran it in an electrolysis cell (the fourth used materials supplied by Rowow LLC). In each case the cell behaved as a cation exchange membrane should: acid formed at the anode side and base at the cathode side of a salt solution.
 
 To get listed, open a [Build Report](../../issues/new?template=build-report.yml). Failed builds are listed too.
 
@@ -15,6 +15,7 @@ To get listed, open a [Build Report](../../issues/new?template=build-report.yml)
 | 1 | 2026-03-22 | PushingButtons ([@SciPushingButtons](https://www.youtube.com/@SciPushingButtons)) | Cation | Pool-filter cation exchange beads ground to powder, mixed about 50/50 by volume with clear PVC cement, applied to woven fiberglass, cured about two hours at room temperature | NaCl electrolysis across the membrane: anode side turned acidic, cathode side basic | [Replicating and Testing Rowow's Open Source Cation Exchange Membrane](https://www.youtube.com/watch?v=-_kMtNR8-Ck) |
 | 2 | 2026-05-09 | Neptunium ([@Neptunium](https://www.youtube.com/@Neptunium)) | Cation | Cation exchange resin ground in a high-speed grinder, mixed with an equal volume of clear PVC cement, spread on a polypropylene sheet, dried about six hours | Salt water cell, graphite anode and stainless steel cathode: cathode side turned alkaline | [Possible breakthrough in electrochemistry](https://www.youtube.com/watch?v=ZRBlKU7zKr8) (build from about 0:55, test from about 2:24) |
 | 3 | 2026-06-03 | NightHawkInLight ([@Nighthawkinlight](https://www.youtube.com/@Nighthawkinlight)) | Cation and anion | Resin ground in a high-speed grinder (anion resin with talc to stop clumping), mixed 50/50 by volume with PVC cement, cast as plain film and painted onto woven fiberglass | Multi-chamber salt electrolysis with pH indicator, plus acid, flow battery and hydrogen demonstrations built with the membranes | [Electricity Does Not "Split" H2O. And That's VERY Useful.](https://www.youtube.com/watch?v=eq7fR9ISuCw) (recipe credited at about 17:16, fabrication from about 18:20) |
+| 4 | 2026-11-21 | Hyperspace Pirate ([@HyperspacePirate](https://www.youtube.com/@HyperspacePirate)) | Cation | Materials supplied by Rowow LLC. Ion exchange resin beads ground to a fine powder, chopped fiberglass as support, PVC cement as binder, poured onto wax paper and dried; the membrane was glued with PVC cement to the divider wall of a cell built from PVC sheet | Sodium sulfate electrolysis with an MMO anode and a titanium cathode: anode side strongly acidic, cathode side strongly alkaline (acid checked by dissolving copper wire, base by dissolving aluminum foil). Run repeatedly to regenerate acid and base for a CO2 capture loop | [Capturing and Mineralizing Atmospheric CO2 In My Garage](https://www.youtube.com/watch?v=7usi1Il5qCI) (credit and materials at about 3:34, fabrication from about 3:47, cell test from about 4:22 to 6:23) |
 
 ### Follow-up work by the same builders
 
@@ -28,7 +29,7 @@ These are not separate replications. They extend builds 1 and 3 and are listed b
 
 ## What Has Not Been Measured Independently
 
-The three replications show that the recipe can be followed from public documentation and that the result passes cations and blocks anions in a working cell. None of them reports ion exchange capacity, area resistance, permselectivity, or durability over weeks of service. Those numbers are the next gap in the public record. If you can measure any of them, add a row to [`data/membrane_characterization.csv`](data/membrane_characterization.csv) following [`data/README.md`](data/README.md).
+The four replications show that the recipe can be followed from public documentation and that the result passes cations and blocks anions in a working cell. None of them reports ion exchange capacity, area resistance, permselectivity, current efficiency, or measured membrane durability over weeks of service. Build 4 adds two builder observations without membrane measurements: acid and base concentrations stopped rising at about 5 to 6 percent, which the builder attributes to back-migration of ions across the membrane, and the MMO anode and titanium cathode showed no visible corrosion over several weeks of use. Those numbers are the next gap in the public record. If you can measure any of them, add a row to [`data/membrane_characterization.csv`](data/membrane_characterization.csv) following [`data/README.md`](data/README.md).
 
 ## Reported, Pending Verification
 

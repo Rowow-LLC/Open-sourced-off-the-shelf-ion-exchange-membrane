@@ -42,13 +42,14 @@ The United States currently has very limited domestic capacity for critical mine
 
 ## Independent Replications
 
-Three independent builders have made this membrane from the published recipe on camera and run it in an electrolysis cell, with acid forming on the anode side and base on the cathode side as a cation exchange membrane should behave:
+At least four builders outside Rowow LLC have made this membrane from the published recipe on camera and run it in an electrolysis cell (the fourth from materials supplied by Rowow LLC), with acid forming on the anode side and base on the cathode side as a cation exchange membrane should behave:
 
 | Published | Builder | Evidence |
 |-----------|---------|----------|
 | 2026-03-22 | PushingButtons | [Replication and test video](https://www.youtube.com/watch?v=-_kMtNR8-Ck), plus follow-ups on a [3D printed test cell](https://www.youtube.com/watch?v=vHhBwo5S-PU) and [neodymium concentration](https://www.youtube.com/watch?v=TID-_3gld_k) |
 | 2026-05-09 | Neptunium | [Build and test video](https://www.youtube.com/watch?v=ZRBlKU7zKr8) |
 | 2026-06-03 | NightHawkInLight | [Build and applications video](https://www.youtube.com/watch?v=eq7fR9ISuCw), cation and anion membranes, covered by [Hackaday](https://hackaday.com/2026/06/05/using-electrolysis-for-more-than-just-generating-hydrogen/) |
+| 2026-11-21 | Hyperspace Pirate | [Build and sodium sulfate splitting video](https://www.youtube.com/watch?v=7usi1Il5qCI), made from materials supplied by Rowow LLC, used to regenerate acid and base for CO2 capture |
 
 None of these builds published ion exchange capacity, area resistance, or permselectivity; those measurements are still open. Full details, method notes and video timestamps are in [BUILDS.md](BUILDS.md), and the same records are in [data/replications.csv](data/replications.csv). Built one yourself? [File a Build Report](../../issues/new?template=build-report.yml), including failures.
 
@@ -67,7 +68,7 @@ None of these builds published ion exchange capacity, area resistance, or permse
 | `Patent-Application.docx` | Editable patent application document |
 | `docs/` | Documentation site (build guide, safety, FAQ) published via GitHub Pages |
 | `data/` | Community characterization dataset, replication records (`replications.csv`) and measurement protocol |
-| `BUILDS.md` | Public log of independent community replications (3 verified) |
+| `BUILDS.md` | Public log of documented community replications (at least 4) |
 | `CONTRIBUTING.md` | How to contribute builds, data, and improvements |
 | `LICENSE` | CERN-OHL-S v2, the CERN Open Hardware Licence (Strongly Reciprocal), open source with share-alike |
 
