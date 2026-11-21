@@ -10,7 +10,7 @@ Developed by [Rowow LLC](https://rowow.net) as part of SEM TECH, an open-source 
 - [Safety](safety.html): read before building anything
 - [FAQ](faq.html): common questions
 - [Characterization Data](https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane/blob/main/data/membrane_characterization.csv): community measurements
-- [Community Builds](https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane/blob/main/BUILDS.md): who has replicated it (3 verified)
+- [Community Builds](https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane/blob/main/BUILDS.md): who has replicated it (documented examples)
 
 ## Why It Matters
 

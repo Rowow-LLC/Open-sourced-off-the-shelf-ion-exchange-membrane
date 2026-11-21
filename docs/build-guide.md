@@ -32,4 +32,4 @@ Video walkthroughs:
 
 ## Full Documentation
 
-The complete patent text, process flowchart, and technical volume are in the [repository](https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane). The patent is dedicated CERN-OHL-S, so every detail is public.
+The complete patent application text and the process flowchart are in the [repository](https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane). The application is pending, not granted, and is proposed for release under the draft Open Technology Charter and draft Patent Non-Assertion Pledge.

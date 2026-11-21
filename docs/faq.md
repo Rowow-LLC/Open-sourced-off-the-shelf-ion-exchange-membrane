@@ -9,7 +9,7 @@ Pulverized commercial ion exchange resin (the kind used in water softeners) disp
 The resin is already functionalized, so the expensive chemistry (sulfonation or amination of a polymer backbone) is skipped entirely. The rest is commodity plastic and solvent. Under $1 per square foot versus roughly $100 per sheet commercially.
 
 **How durable is it?**
-Testing in acidic and alkaline mining solutions at high oxidizing potential has shown durability over months of exposure. PVC and CPVC are chemically resistant matrices, and the membrane is watertight when properly cast.
+No membrane failure has been observed in about a year of use in various batch processes in harsh acidic mining conditions, using hand-cast sheets 2 to 4 mm thick. PVC and CPVC are chemically resistant matrices, and the membrane is watertight when properly cast.
 
 **Cation vs anion membrane?**
 A cation exchange membrane passes positive ions and blocks negative ones. An anion exchange membrane does the opposite. Cell designs use one or both to control where ions go.
@@ -26,10 +26,10 @@ Yes, membrane electrolysis can split salts into acid and base streams, related t
 ## SEM TECH
 
 **What is SEM TECH?**
-Salt Electro Mining Technology: an open-source electrochemical platform that uses saltwater chemistry, electricity, and these membranes to extract, separate, and refine metals from ores, e-waste, tailings, and waste streams, with in-situ acid regeneration in a closed loop.
+Salt Electro Mining Technology: an open-source electrochemical platform that uses saltwater chemistry, electricity, and these membranes to extract, separate, and refine metals from ores, e-waste, tailings, and waste streams, with acid regenerated in the cell during batch runs.
 
 **Does it actually work?**
-Proof of function is demonstrated publicly at lab and prototype scale, including a working divided cell and processing of real mining materials. See the [Proof of Function video](https://www.youtube.com/@Rowow). Development toward pilot scale is ongoing.
+Proof of function is demonstrated publicly at lab and prototype scale, including a working divided cell and processing of real mining materials. See the [Proof of Function video](https://www.youtube.com/@Rowow).
 
 **Can it process e-waste?**
 Yes, e-waste is a major target application: copper, gold, silver, palladium, nickel, tin, and rare earths from circuit boards and scrap.
@@ -46,4 +46,4 @@ The components are accessible and the system scales down, but this is not casual
 [Report your build](https://github.com/Rowow-LLC/Open-sourced-off-the-shelf-ion-exchange-membrane/issues/new?template=build-report.yml). Working or not, the data helps.
 
 **Can I use this commercially?**
-Yes. CERN-OHL-S means no rights reserved, no permission needed, commercial use included.
+Yes. The design files are published under CERN-OHL-S v2, which allows commercial use as long as you share your design source under the same license. The pending patent application is proposed for release under the draft Open Technology Charter and draft Patent Non-Assertion Pledge, which are not yet in effect.

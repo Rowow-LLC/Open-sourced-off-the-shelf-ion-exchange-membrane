@@ -15,7 +15,7 @@
 This repository contains the **open-source design, process documentation, and filed patent application (pending, not granted)** for a heterogeneous ion exchange membrane that can be fabricated using inexpensive, off-the-shelf precursors. No specialized suppliers or industrial equipment are required.
 
 Ion exchange membranes are a critical component in electrochemical systems used for:
-- Precious and rare earth metal recovery
+- Precious metal recovery and rare earth element concentration
 - Water purification and desalination
 - Electroplating and electrorefining
 - Fuel cells and flow batteries

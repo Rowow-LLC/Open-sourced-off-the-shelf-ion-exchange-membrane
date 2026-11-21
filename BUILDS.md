@@ -2,7 +2,7 @@
 
 Independent replications of the open-source ion exchange membrane. Every entry links to public evidence published by the builder, not by Rowow LLC. The same records are kept in machine-readable form in [`data/replications.csv`](data/replications.csv).
 
-**Verified independent replications: 3** (as of 2026-11-03)
+**Documented independent replications with public evidence: 3** (as of 2026-11-03). This is not the total; many more builders have reported builds on the Rowow Discord and in YouTube comments.
 
 Three builders outside Rowow LLC fabricated the membrane from the published recipe on camera and then ran it in an electrolysis cell. In each case the cell behaved as a cation exchange membrane should: acid formed at the anode side and base at the cathode side of a salt solution.
 
