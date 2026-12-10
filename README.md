@@ -113,7 +113,7 @@ This is open-source research conducted by a small, independent team based in Flo
 
 - ❤️ **[Become a Patron on Patreon](https://www.patreon.com/c/rowow)** — get exclusive updates, behind-the-scenes content, and early research previews
 - 💛 **[Support on GoFundMe](https://www.gofundme.com/f/rowow)** — every contribution helps fund equipment, testing, and open-source documentation
-- **[Sponsor on GitHub](https://github.com/sponsors/Rowow1)** — zero-fee recurring support, tiers from $5
+- **[Sponsor on GitHub](https://github.com/sponsors/RobertRowow)** — zero-fee recurring support, tiers from $5
 - **[Buy a coffee on Ko-fi](https://ko-fi.com/rowow)** — one-time or monthly, goes straight to lab consumables
 - 💬 **[Join our Discord](https://discord.gg/e7CmU2ekky)** — connect with the community, ask questions, and share builds
 - ⭐ **Star this repository** to help others discover it
