@@ -50,7 +50,7 @@ At least four builders outside Rowow LLC have made this membrane from the publis
 | 2026-03-22 | PushingButtons | [Replication and test video](https://www.youtube.com/watch?v=-_kMtNR8-Ck), plus follow-ups on a [3D printed test cell](https://www.youtube.com/watch?v=vHhBwo5S-PU) and [neodymium concentration](https://www.youtube.com/watch?v=TID-_3gld_k) |
 | 2026-05-09 | Neptunium | [Build and test video](https://www.youtube.com/watch?v=ZRBlKU7zKr8) |
 | 2026-06-03 | NightHawkInLight | [Build and applications video](https://www.youtube.com/watch?v=eq7fR9ISuCw), cation and anion membranes, covered by [Hackaday](https://hackaday.com/2026/06/05/using-electrolysis-for-more-than-just-generating-hydrogen/) |
-| 2026-11-21 | Hyperspace Pirate | [Build and sodium sulfate splitting video](https://www.youtube.com/watch?v=7usi1Il5qCI), made from materials supplied by Rowow LLC, used to regenerate acid and base for CO2 capture |
+| 2026-11-21 | Hyperspace Pirate | [Build and sodium sulfate splitting video](https://www.youtube.com/watch?v=7usi1Il5qCI), made from materials supplied by Rowow LLC, used to regenerate acid and base for CO2 capture, plus a follow-up with a [thinner brushed membrane making potassium hydroxide](https://www.youtube.com/watch?v=Cp9Lg92BAzI) |
 
 None of these builds published ion exchange capacity, area resistance, or permselectivity; those measurements are still open. Full details, method notes and video timestamps are in [BUILDS.md](BUILDS.md), and the same records are in [data/replications.csv](data/replications.csv). Built one yourself? [File a Build Report](../../issues/new?template=build-report.yml), including failures.
 
