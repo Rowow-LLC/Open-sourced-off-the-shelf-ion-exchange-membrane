@@ -19,13 +19,14 @@ To get listed, open a [Build Report](../../issues/new?template=build-report.yml)
 
 ### Follow-up work by the same builders
 
-These are not separate replications. They extend builds 1 and 3 and are listed because they use the membrane in further experiments.
+These are not separate replications. They extend builds 1, 3 and 4 and are listed because they use the membrane in further experiments.
 
 | Published | Builder | What was done | Evidence |
 |-----------|---------|---------------|----------|
 | 2026-04-12 | PushingButtons | Designed a 3D-printable membrane test cell (O-ring seals, headspace ports) and tested membranes with potassium carbonate and sodium acetate electrolytes, with gas analysis on both sides and a final pH check | [3D Printing Electrolysis Cells for Testing Rowow DIY Cation Exchange Membranes + Gas Analysis](https://www.youtube.com/watch?v=vHhBwo5S-PU) |
 | 2026-05-15 | PushingButtons | Electrolysis of dissolved neodymium magnet in sulfuric acid across the membrane; neodymium absorbance on the cathode side rose, measured by UV-VIS. This shows concentration, not separation of neodymium from iron | [Using Rowow's Cation Exchange Membrane to Concentrate Neodymium Magnet Solution](https://www.youtube.com/watch?v=TID-_3gld_k) |
 | 2026-06-05 | Hackaday (written coverage of build 3) | Article by Maya Posch on the NightHawkInLight video, crediting the Rowow membrane recipe | [Using Electrolysis For More Than Just Generating Hydrogen](https://hackaday.com/2026/06/05/using-electrolysis-for-more-than-just-generating-hydrogen/) |
+| 2026-12-26 | Hyperspace Pirate | Made a second, thinner cation membrane by brushing resin powder in PVC cement onto fiberglass cloth, because the poured membrane of build 4 was thick and added several ohms of resistance. Joined two PVC elbows with it in between and converted potassium carbonate from banana peel ash to potassium hydroxide at about 1 A; the cathode liquid was strongly alkaline and dissolved aluminum. The voltage stayed above 20 V, chloride in the ash released chlorine gas so the cell was moved outdoors, and the MMO anode was consumed in the overnight run. The video credits the Rowow method and does not say who supplied the materials | [Dissolving Glass and Metal With Bananas](https://www.youtube.com/watch?v=Cp9Lg92BAzI) (credit at about 2:27 and 10:23, fabrication from about 10:47, cell run from about 12:24 to 15:21) |
 
 ## What Has Not Been Measured Independently
 
