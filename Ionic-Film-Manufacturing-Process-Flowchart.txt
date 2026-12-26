@@ -52,7 +52,8 @@ Step 8: Spread paste to uniform 0.5–2mm thickness
 Step 9: Allow THF solvent to evaporate — do not disturb for 30-60 min
 
 PHASE 4 — CURING
-Step 10: Cure 24h at room temperature (or 4-6h at 40-50C)
+Step 10: Cure 24h at room temperature, outdoors or under strong exhaust
+         ventilation. Do not heat the film: the solvent vapor can ignite.
 Step 11: Peel film, inspect for cracks/bubbles, trim edges
 Step 12: Soak in DI water or 0.1M NaCl for 1-4h to hydrate ion groups
 
